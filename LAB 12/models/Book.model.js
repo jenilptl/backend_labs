@@ -5,7 +5,9 @@ const BookSchema = mongoose.Schema({
   BookTitle   :   String,
   BookAuthor  :   String,
   BookType    :   String,
-  BookPrice   :   Number
+  BookPrice   :   Number,
+  totalQuantity:  Number,
+  availableQuantity: Number
 },{timestamps:true})
 
 module.exports=mongoose.model('Book',BookSchema)

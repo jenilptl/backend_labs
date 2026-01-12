@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 const StudentSchema = mongoose.Schema({
-    Stuid      : String,
+  Stuid      : String,
   Stuname  : String,
   StuPass  : String,
   StuEmail : String,
