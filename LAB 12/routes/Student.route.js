@@ -1,5 +1,5 @@
 const express = require('express')
-const Stu = require('../models/Student.model')
+const Stu = require('../models/student.model')
 
 const StuRouter = express.Router()
 StuRouter.use(express.json())

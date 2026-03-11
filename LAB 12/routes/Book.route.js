@@ -1,5 +1,5 @@
 const express = require('express')
-const Book = require('../models/Book.model')
+const Book = require('../models/book.model')
 
 const BookRouter = express.Router()
 BookRouter.use(express.json())

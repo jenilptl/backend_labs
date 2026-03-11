@@ -1,6 +1,6 @@
 const express = require('express')
-const Transaction = require('../models/Transection.model')
-const Book = require('../models/Book.model')
+const Transaction = require('../models/transaction.model')
+const Book = require('../models/book.model')
 
 const TransRoute = express.Router()
 TransRoute.use(express.json())

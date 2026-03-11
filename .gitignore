@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+output.txt
+temp.txt
+data.txt
+info.txt
+watchme.txt
+.DS_Store

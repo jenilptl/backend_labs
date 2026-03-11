@@ -1,5 +1,5 @@
 const express = require('express')
-const Librarian = require('../models/Librarian.model')
+const Librarian = require('../models/librarian.model')
 
 const LibRouter = express.Router()
 LibRouter.use(express.json())

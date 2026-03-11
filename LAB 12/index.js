@@ -5,7 +5,7 @@ require('dotenv').config()
 const BookRouter = require('./routes/book.route')
 const LibRouter = require('./routes/librarian.route')
 const StuRouter = require('./routes/student.route')
-const TransRoute = require('./routes/transection.route')
+const TransRoute = require('./routes/transaction.route')
 
 const app = express()
 app.use(express.json())
